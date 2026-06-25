@@ -2,7 +2,7 @@
 
 This is my first GitHub project.
 
-I am lerning to code and using Claude Code to help me ship my first pull request.
+I am learning to code and using Claude Code to help me ship my first pull request.
 
 ## Goals
 
